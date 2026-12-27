@@ -1,0 +1,23 @@
+{
+  "name": "review_confidentiality_cites_heading",
+  "kind": "review",
+  "fixture": "contract.txt",
+  "expect": {
+    "ok": true,
+    "checklist": {
+      "items": {
+        "$contains": {
+          "id": "confidentiality",
+          "status": "found",
+          "citations": {
+            "$contains": {
+              "heading": "2. Confidentiality",
+              "confidence": "heading",
+              "excerpt": {"$contains": "Confidential Information"}
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "mcp_tool_extract_clause_count",
+  "kind": "mcp_call",
+  "tool": "contract_extract_clauses",
+  "arguments": {"path": "contract.txt"},
+  "fixture": "contract.txt",
+  "expect": {"ok": true, "clause_count": 9, "read_only": true}
+}

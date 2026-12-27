@@ -1,0 +1,13 @@
+{
+  "name": "cli_review_markdown_lists_findings",
+  "kind": "cli",
+  "fixture": "contract.txt",
+  "args": ["review", "--file", "{fixture}", "--format", "markdown"],
+  "expect_exit": 0,
+  "expect_text_contains": [
+    "# Contract review checklist",
+    "- [x] **Confidentiality**",
+    "- [ ] **Force majeure**",
+    "not legal advice"
+  ]
+}

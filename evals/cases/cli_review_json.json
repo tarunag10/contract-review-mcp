@@ -1,0 +1,12 @@
+{
+  "name": "cli_review_json_summary",
+  "kind": "cli",
+  "fixture": "contract.txt",
+  "args": ["review", "--file", "{fixture}"],
+  "expect_exit": 0,
+  "expect_json": {
+    "ok": true,
+    "read_only": true,
+    "summary": {"clauses": 9, "items": 10, "found": 8, "not_found": 2}
+  }
+}

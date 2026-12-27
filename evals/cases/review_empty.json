@@ -1,0 +1,10 @@
+{
+  "name": "review_empty_text_warns_and_finds_nothing",
+  "kind": "review",
+  "text": "",
+  "expect": {
+    "ok": true,
+    "summary": {"clauses": 0, "items": 10, "found": 0, "not_found": 10},
+    "warnings": {"$contains": "document is empty"}
+  }
+}

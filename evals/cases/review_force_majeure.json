@@ -1,0 +1,19 @@
+{
+  "name": "review_marks_force_majeure_not_found",
+  "kind": "review",
+  "fixture": "contract.txt",
+  "expect": {
+    "ok": true,
+    "checklist": {
+      "id": "general_commercial",
+      "items": {
+        "$contains": {
+          "id": "force_majeure",
+          "status": "not_found",
+          "citation_count": 0,
+          "citations": []
+        }
+      }
+    }
+  }
+}

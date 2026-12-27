@@ -1,0 +1,7 @@
+{
+  "name": "cli_missing_file_is_read_error",
+  "kind": "cli",
+  "args": ["review", "--file", "{tmp}/nope.txt"],
+  "expect_exit": 2,
+  "expect_json": {"ok": false, "error": {"code": "read_error"}}
+}

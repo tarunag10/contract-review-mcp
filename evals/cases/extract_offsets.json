@@ -1,0 +1,7 @@
+{
+  "name": "clause_offsets_slice_source_exactly",
+  "kind": "extract",
+  "fixture": "contract.txt",
+  "check_offsets": true,
+  "expect": {"ok": true, "count": 9, "slices_match": true, "ordered": true}
+}

@@ -1,0 +1,12 @@
+{
+  "name": "review_finds_eight_items_and_two_gaps",
+  "kind": "review",
+  "fixture": "contract.txt",
+  "expect": {
+    "ok": true,
+    "read_only": true,
+    "summary": {"clauses": 9, "items": 10, "found": 8, "not_found": 2},
+    "invariants": {"citations_in_range": true},
+    "disclaimer": {"$contains": "not legal advice"}
+  }
+}
