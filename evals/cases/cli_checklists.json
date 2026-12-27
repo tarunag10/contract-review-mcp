@@ -1,0 +1,12 @@
+{
+  "name": "cli_checklists_lists_general_commercial",
+  "kind": "cli",
+  "args": ["checklists"],
+  "expect_exit": 0,
+  "expect_json": {
+    "ok": true,
+    "checklists": [
+      {"id": "general_commercial", "title": "General commercial contract checklist (starter)"}
+    ]
+  }
+}

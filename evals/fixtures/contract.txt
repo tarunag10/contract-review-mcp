@@ -1,0 +1,27 @@
+MASTER SERVICES AGREEMENT
+
+This Agreement is made between Example Client Ltd and Example Supplier Ltd.
+
+1. Term and Renewal
+The initial term is 12 months and renews annually unless notice is given.
+
+2. Confidentiality
+Each party shall keep Confidential Information confidential.
+
+3. Limitation of Liability
+The supplier's liability is capped at the fees paid in the preceding year.
+
+4. Termination
+Either party may terminate on 30 days' written notice.
+
+5. Governing Law
+This Agreement is governed by the laws of England and Wales.
+
+6. Data Protection
+The supplier processes personal data under a data processing agreement.
+
+7. Notices
+Notices must be in writing to the addresses in Schedule 1.
+
+8. Assignment
+Neither party may assign without consent.

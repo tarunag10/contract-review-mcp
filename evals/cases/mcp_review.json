@@ -1,0 +1,13 @@
+{
+  "name": "mcp_tool_review_is_read_only_and_cited",
+  "kind": "mcp_call",
+  "tool": "contract_review_checklist",
+  "arguments": {"path": "contract.txt"},
+  "fixture": "contract.txt",
+  "expect": {
+    "ok": true,
+    "read_only": true,
+    "summary": {"found": 8, "not_found": 2},
+    "document": {"path": "contract.txt"}
+  }
+}

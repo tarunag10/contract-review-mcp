@@ -1,0 +1,17 @@
+{
+  "name": "review_custom_checklist_for_non_solicit",
+  "kind": "review",
+  "text": "1. Non-Solicitation\nDo not solicit staff for 12 months.\n",
+  "custom_checklist": {
+    "id": "custom_nda",
+    "title": "Custom NDA checklist",
+    "items": [
+      { "id": "non_solicit", "title": "Non-solicitation", "keywords": ["non-solicitation", "solicit"] }
+    ]
+  },
+  "expect": {
+    "ok": true,
+    "checklist": {"id": "custom_nda", "items": {"$contains": {"id": "non_solicit", "status": "found"}}},
+    "summary": {"found": 1, "not_found": 0}
+  }
+}

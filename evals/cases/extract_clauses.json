@@ -1,0 +1,12 @@
+{
+  "name": "extract_clauses_from_fixture",
+  "kind": "extract",
+  "fixture": "contract.txt",
+  "expect": {
+    "ok": true,
+    "count": 9,
+    "headings": {
+      "$len": 9
+    }
+  }
+}
